@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Colores Neon Matrix -->
+    <color name="matrix_background">#0d0221</color> <!-- Fondo oscuro principal -->
+    <color name="neon_blue_text">#ade8f4</color> <!-- Texto neón azul claro -->
+    <color name="neon_blue_interactive">#48cae4</color> <!-- Elementos interactivos azul neón más brillante -->
+    <color name="neon_blue_shadow">#0077b6</color> <!-- Sombra para el efecto glow -->
+
+    <color name="dark_button_background">#240046</color> <!-- Fondo oscuro para botones/tarjetas -->
+    <color name="dark_button_stroke">#3c096c</color> <!-- Borde para botones/tarjetas -->
+
+    <!-- Puedes añadir más colores neón si lo deseas -->
+    <color name="neon_green_text">#9ef01a</color>
+    <color name="neon_green_shadow">#38b000</color>
+    <color name="neon_pink_text">#f72585</color>
+    <color name="neon_pink_shadow">#b5179e</color>
+    <color name="neon_blue_text_translucent">#80ade8f4</color>
+</resources>

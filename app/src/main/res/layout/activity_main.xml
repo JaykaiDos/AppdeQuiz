@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@color/matrix_background"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bienvenido al Quiz- Beta"
+        android:textColor="@color/neon_blue_text"
+        android:textSize="28sp"
+        android:fontFamily="@font/roboto_mono"
+        android:layout_marginBottom="32dp"
+        android:shadowColor="@color/neon_blue_shadow"
+        android:shadowDx="0"
+        android:shadowDy="0"
+        android:shadowRadius="10"/>
+
+    <EditText
+        android:id="@+id/editTextNombre"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Ingresa tu nombre"
+        android:inputType="textPersonName"
+        android:textColor="@color/neon_blue_text"
+        android:textColorHint="@color/neon_blue_text_translucent" />
+    <Button
+        android:id="@+id/buttonIniciarQuiz"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Iniciar Quiz"
+        android:background="@drawable/button_background_neon"
+        android:textColor="@color/matrix_background"
+        android:fontFamily="@font/roboto_mono"
+        android:textSize="20sp"
+        android:padding="16dp"
+        app:backgroundTint="@null"/>
+</LinearLayout>

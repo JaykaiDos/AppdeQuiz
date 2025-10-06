@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_quiz"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/matrix_background"
+    android:padding="24dp"
+    tools:context=".QuizActivity">
+
+    <TextView
+        android:id="@+id/textViewNumeroPregunta"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="24dp"
+        android:fontFamily="@font/roboto_mono"
+        android:text="Pregunta: X/Y"
+        android:textColor="@color/neon_blue_text"
+        android:textSize="18sp"
+        android:shadowColor="@color/neon_blue_shadow"
+        android:shadowDx="0"
+        android:shadowDy="0"
+        android:shadowRadius="8" />
+
+    <TextView
+        android:id="@+id/textViewPregunta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/textViewNumeroPregunta"
+        android:layout_marginBottom="32dp"
+        android:fontFamily="@font/roboto_mono"
+        android:gravity="center"
+        android:text="Cargando pregunta..."
+        android:textColor="@color/neon_blue_text"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:shadowColor="@color/neon_blue_shadow"
+        android:shadowDx="0"
+        android:shadowDy="0"
+        android:shadowRadius="10" />
+
+    <RadioGroup
+        android:id="@+id/radioGroupOpciones"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/textViewPregunta"
+        android:layout_centerInParent="true"
+        android:orientation="vertical">
+
+        <RadioButton
+            android:id="@+id/radioButtonOpcion1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/radio_button_background_neon"
+            android:fontFamily="@font/roboto_mono"
+            android:padding="16dp"
+            android:text="Opción 1"
+            android:textColor="@color/neon_blue_text"
+            android:buttonTint="@color/neon_blue_interactive"
+            android:shadowColor="@color/neon_blue_shadow"
+            android:shadowDx="0"
+            android:shadowDy="0"
+            android:shadowRadius="5"
+            android:textSize="18sp" />
+
+        <RadioButton
+            android:id="@+id/radioButtonOpcion2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/radio_button_background_neon"
+            android:fontFamily="@font/roboto_mono"
+            android:padding="16dp"
+            android:text="Opción 2"
+            android:textColor="@color/neon_blue_text"
+            android:buttonTint="@color/neon_blue_interactive"
+            android:shadowColor="@color/neon_blue_shadow"
+            android:shadowDx="0"
+            android:shadowDy="0"
+            android:shadowRadius="5"
+            android:textSize="18sp" />
+
+        <RadioButton
+            android:id="@+id/radioButtonOpcion3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/radio_button_background_neon"
+            android:fontFamily="@font/roboto_mono"
+            android:padding="16dp"
+            android:text="Opción 3"
+            android:textColor="@color/neon_blue_text"
+            android:buttonTint="@color/neon_blue_interactive"
+            android:shadowColor="@color/neon_blue_shadow"
+            android:shadowDx="0"
+            android:shadowDy="0"
+            android:shadowRadius="5"
+            android:textSize="18sp" />
+
+        <RadioButton
+            android:id="@+id/radioButtonOpcion4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/radio_button_background_neon"
+            android:fontFamily="@font/roboto_mono"
+            android:padding="16dp"
+            android:text="Opción 4"
+            android:textColor="@color/neon_blue_text"
+            android:buttonTint="@color/neon_blue_interactive"
+            android:shadowColor="@color/neon_blue_shadow"
+            android:shadowDx="0"
+            android:shadowDy="0"
+            android:shadowRadius="5"
+            android:textSize="18sp" />
+
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/buttonSiguiente"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginTop="32dp"
+        android:background="@drawable/button_background_neon"
+        android:fontFamily="@font/roboto_mono"
+        android:padding="16dp"
+        android:text="Siguiente"
+        android:textColor="@color/matrix_background"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:backgroundTint="@null" />
+
+</RelativeLayout>

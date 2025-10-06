@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_resultado"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@color/matrix_background"
+    tools:context=".ResultadoActivity">
+
+    <TextView
+        android:id="@+id/textViewResultadoNombre"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="¡Felicidades, [Nombre]!"
+        android:textColor="@color/neon_green_text"
+        android:textSize="28sp"
+        android:fontFamily="@font/roboto_mono"
+        android:layout_marginBottom="16dp"
+        android:gravity="center"
+        android:shadowColor="@color/neon_green_shadow"
+        android:shadowDx="0"
+        android:shadowDy="0"
+        android:shadowRadius="10"/>
+
+    <TextView
+        android:id="@+id/textViewResultadoPuntaje"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tu puntuación: X / Y"
+        android:textColor="@color/neon_blue_text"
+        android:textSize="24sp"
+        android:fontFamily="@font/roboto_mono"
+        android:layout_marginBottom="32dp"
+        android:shadowColor="@color/neon_blue_shadow"
+        android:shadowDx="0"
+        android:shadowDy="0"
+        android:shadowRadius="8"/>
+
+    <Button
+        android:id="@+id/buttonVolverAlInicio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Volver al Inicio"
+        android:background="@drawable/button_background_neon"
+        android:textColor="@color/matrix_background"
+        android:fontFamily="@font/roboto_mono"
+        android:textSize="20sp"
+        android:padding="16dp"
+        app:backgroundTint="@null"/>
+</LinearLayout>
